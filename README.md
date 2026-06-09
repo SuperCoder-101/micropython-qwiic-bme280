@@ -29,7 +29,7 @@ If you are using a different I2C bus, such as I2C(1), you will need to change th
 
 ## Software Tested
 
-- MicroPython v1.28.0 on 2026-04-06
+- **MicroPython v1.28.0 on 2026-04-06**
 
 ## Why this version exists
 
