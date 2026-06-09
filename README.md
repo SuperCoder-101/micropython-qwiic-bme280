@@ -17,7 +17,7 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 - SparkFun BME280
 - Adafruit BME280
 
-Note: The Adafruit BME280 can also work with this library.
+**Note:** The Adafruit BME280 can also work with this library.
 
 ```md
 ## Important Note
