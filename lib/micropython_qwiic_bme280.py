@@ -1,5 +1,5 @@
 #-----------------------------------------------------------------------------
-# qwiic_bme280.py
+# micropython_qwiic_bme280.py
 #
 # MicroPython library for the SparkFun Qwiic BME280 sensor.
 #
