@@ -24,13 +24,11 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 - https://www.sparkfun.com/sparkfun-atmospheric-sensor-breakout-bme280-qwiic.html?gad_source=1&gad_campaignid=21251727806&gbraid=0AAAAADsj4EQWOjbxduVciTlwHQFJbTeEu&gclid=CjwKCAjw857RBhAgEiwAI-1yKJC5esQGuOEy0-Cbsdb0PM-7PAET6qnOVUe3zWOvJQkhEtM4RHMzWBoCsa8QAvD_BwE
 
 
-```md
-## Important Note
+> [!NOTE]
+> The default example setup uses MicroPython I2C(0). Make sure your BME280 is connected to the correct SDA/SCL pins for I2C0 on your board.
+>
+> If you are using a different I2C bus, such as I2C(1), you will need to change the I2C setup in the example code.
 
-The default example setup uses MicroPython I2C(0). Make sure your BME280 is connected to the correct SDA/SCL pins for I2C0 on your board.
-
-If you are using a different I2C bus, such as I2C(1), you will need to change the I2C setup in the example code.
-```
 
 ## Software Tested
 
