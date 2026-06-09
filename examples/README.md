@@ -83,11 +83,9 @@ Required files:
 lib/
 └── qwiic_i2c/
 |   ├── __init__.py
-|   ├── circuitpython_i2c.py
 |   ├── i2c_driver.py
-|   ├── linux_i2c.py
 |   └── micropython_i2c.py
-├── qwiic_bme280.py
+├── micropython_qwiic_bme280.py
 ```
 
 ## Notes
