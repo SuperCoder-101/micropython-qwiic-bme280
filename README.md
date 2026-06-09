@@ -25,4 +25,18 @@ This version is focused on a simple MicroPython workflow: copy the files from th
 
 I made this because I prefer MicroPython projects where the required library files are included directly with the project.
 
+## Installation
+
+Copy everything from the `lib/` folder to your MicroPython board.
+
+Required files:
+
+```text
+lib/qwiic_i2c/
+lib/qwiic_bme280.py
+
+After copying, your board should have something like the above.
+
+
+
 
