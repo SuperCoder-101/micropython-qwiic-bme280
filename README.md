@@ -60,3 +60,25 @@ lib/
 ```
 
 After copying, your board should have something like the above. Again, I only included the files `circuitpython_i2c.py` and `linux_i2c.py` in qwiic_i2c, just in case I ever plan to use them in the future.
+
+## Example Usage
+
+```python
+import time
+import qwiic_bme280
+
+bme = qwiic_bme280.QwiicBme280()
+
+if bme.connected == False:
+    print("BME280 not detected. Check your wiring and I2C bus setup.")
+else:
+    bme.begin()
+
+    while True:
+        print("Temperature: {:.2f} C".format(bme.temperature_celsius))
+        print("Humidity: {:.2f} %".format(bme.humidity))
+        print("Pressure: {:.2f} Pa".format(bme.pressure))
+        print()
+
+        time.sleep(1)
+```
