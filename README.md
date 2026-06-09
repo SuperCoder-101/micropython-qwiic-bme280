@@ -16,8 +16,7 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 - Raspberry Pi Pico 2 W
 - SparkFun BME280
 
-**Product Link:**
-
+**Product Link:**                                                                                                            
 https://www.sparkfun.com/sparkfun-atmospheric-sensor-breakout-bme280-qwiic.html?gad_source=1&gad_campaignid=21251727806&gbraid=0AAAAADsj4EQWOjbxduVciTlwHQFJbTeEu&gclid=CjwKCAjw857RBhAgEiwAI-1yKJC5esQGuOEy0-Cbsdb0PM-7PAET6qnOVUe3zWOvJQkhEtM4RHMzWBoCsa8QAvD_BwE
 
 
