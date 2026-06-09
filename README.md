@@ -19,7 +19,7 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 
 Note: The Adafruit BME280 can also work with this library.
 
-```mb
+``` mb
 ## Important Note
 
 The default example setup uses MicroPython I2C(0). Make sure your BME280 is connected to the correct SDA/SCL pins for I2C0 on your board.
