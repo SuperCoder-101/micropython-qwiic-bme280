@@ -59,6 +59,13 @@ lib/
 
 After copying, your board should have something like the above.
 
+Optional/reference files included in this repository:
+```text
+qwiic_i2c/
+├── circuitpython_i2c.py
+└── linux_i2c.py
+```
+
 ## Example Usage
 
 ```python
