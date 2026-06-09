@@ -56,4 +56,4 @@ lib/
 ├── qwiic_bme280.py
 ```
 
-After copying, your board should have something like the above. Again, I only included the files "circuitpython_i2c.py" and "linux_i2c.py" in qwiic_i2c, just in case I ever plan to use them in the future.
+After copying, your board should have something like the above. Again, I only included the files `circuitpython_i2c.py` and `linux_i2c.py` in qwiic_i2c, just in case I ever plan to use them in the future.
