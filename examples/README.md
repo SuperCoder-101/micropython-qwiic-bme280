@@ -65,7 +65,7 @@ It demonstrates:
 
 > [!NOTE]
 > The library keeps SparkFun's original `tempature_oversample` property name.
-> 
+> Even though it's not spelled correctly, this is what it is called in the library.
 ## Running an Example
 
 Copy the example file you want to run onto your MicroPython board.
