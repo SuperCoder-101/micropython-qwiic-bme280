@@ -12,6 +12,8 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 - Raspberry Pi Pico W/Raspberry Pi Pico 2W
 - Sparkfun BME280/Adafruit BME280
 
+Note: You can get the Adafruit BME280 to work with this library
+
 ## Software Version
 - MicroPython v1.28.0 on 2026-04-06
 
