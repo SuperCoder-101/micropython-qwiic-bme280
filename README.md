@@ -83,11 +83,11 @@ else:
         print("Temperature: {:.2f} C".format(bme.temperature_celsius))
         print("Humidity: {:.2f} %".format(bme.humidity))
         print("Pressure: {:.2f} Pa".format(bme.pressure))
-```
-## Future Work
-[!NOTE]
-This project is considered complete and is provided as-is. Future updates may occur if necessary, but active development is not planned.
         print()
 
         time.sleep(1)
+```
+## Future Work
+>[!NOTE]
+>This project is considered complete and is provided as-is. Future updates may occur if necessary, but active development is not planned.
 ```
