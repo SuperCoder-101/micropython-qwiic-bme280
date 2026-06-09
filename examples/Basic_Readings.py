@@ -1,4 +1,18 @@
-### Example 1: Basic Readings
+#-----------------------------------------------------------------------------
+# Basic_Readings.py
+#
+# MicroPython port of SparkFun's qwiic_bme280_py BME280 library.
+#
+# Based on:
+# https://github.com/sparkfun/qwiic_bme280_py
+#
+# Original code copyright (c) 2019 SparkFun Electronics
+# MicroPython conversion/modifications copyright (c) 2026 Sophia J Anderson
+#
+# SPDX-License-Identifier: MIT
+#-----------------------------------------------------------------------------
+# Example 1: Basic Readings
+
 import time
 import micropython_qwiic_bme280 as bme280
 
