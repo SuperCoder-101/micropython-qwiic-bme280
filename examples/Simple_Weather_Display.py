@@ -4,7 +4,7 @@
 # MicroPython port of SparkFun's qwiic_bme280_py BME280 library.
 #
 # Based on:
-# https://github.com/sparkfun/qwiic_bme280_py
+# https://github.com/sparkfun/qwiic_bme280_py/examples
 #
 # Original code copyright (c) 2019 SparkFun Electronics
 # MicroPython conversion/modifications copyright (c) 2026 Sophia J Anderson
