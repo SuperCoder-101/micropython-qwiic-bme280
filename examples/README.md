@@ -47,7 +47,7 @@ This example is useful if you want nicer serial output for a simple weather moni
 
 Copy the example file you want to run onto your MicroPython board.
 
-For example, to run the basic readings example, copy `basic_readings.py` to your board and run it from your MicroPython editor or terminal.
+For example, to run the basic readings example, copy `Basic_Readings.py` to your board and run it from your MicroPython editor or terminal.
 
 ## Required Library Files
 
