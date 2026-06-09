@@ -43,6 +43,29 @@ It displays:
 
 This example is useful if you want nicer serial output for a simple weather monitoring project.
 
+### `oversampling_altitude.py`
+
+This example shows how to use the BME280 sensor with custom sensor settings.
+
+It demonstrates:
+
+- Temperature in Fahrenheit
+- Humidity
+- Pressure
+- Estimated altitude in feet
+- Filter setting
+- Standby time setting
+- Temperature oversampling
+- Pressure oversampling
+- Humidity oversampling
+- Normal measurement mode
+
+> [!NOTE]
+> Altitude is estimated from pressure, so it may not be exact unless the pressure reference/settings match your location.
+
+> [!NOTE]
+> The library keeps SparkFun's original `tempature_oversample` property name.
+> 
 ## Running an Example
 
 Copy the example file you want to run onto your MicroPython board.
