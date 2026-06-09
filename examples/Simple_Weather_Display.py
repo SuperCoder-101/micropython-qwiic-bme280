@@ -1,4 +1,17 @@
-### Example 3: Simple Weather Display
+#-----------------------------------------------------------------------------
+# Simple_Weather_Display.py
+#
+# MicroPython port of SparkFun's qwiic_bme280_py BME280 library.
+#
+# Based on:
+# https://github.com/sparkfun/qwiic_bme280_py
+#
+# Original code copyright (c) 2019 SparkFun Electronics
+# MicroPython conversion/modifications copyright (c) 2026 Sophia J Anderson
+#
+# SPDX-License-Identifier: MIT
+#-----------------------------------------------------------------------------
+# Example 3: Simple Weather Display
 
 import time
 import micropython_qwiic_bme280 as bme280
