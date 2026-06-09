@@ -4,7 +4,7 @@ An unofficial MicroPython port of SparkFun's `qwiic_bme280_py` BME280 library.
 
 This repository is intended for MicroPython. Some unmodified SparkFun `qwiic_i2c` files are included for completeness/reference, but only the MicroPython path has been tested.
 
-Original library:  
+**Original library:**
 https://github.com/sparkfun/qwiic_bme280_py
 
 Original library copyright belongs to SparkFun Electronics and is licensed under the MIT License.  
@@ -16,8 +16,9 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 - Raspberry Pi Pico 2 W
 - SparkFun BME280
 
-Product Link:
+**Product Link:**
 https://www.sparkfun.com/sparkfun-atmospheric-sensor-breakout-bme280-qwiic.html?gad_source=1&gad_campaignid=21251727806&gbraid=0AAAAADsj4EQWOjbxduVciTlwHQFJbTeEu&gclid=CjwKCAjw857RBhAgEiwAI-1yKJC5esQGuOEy0-Cbsdb0PM-7PAET6qnOVUe3zWOvJQkhEtM4RHMzWBoCsa8QAvD_BwE
+
 
 ```md
 ## Important Note
