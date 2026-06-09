@@ -17,11 +17,11 @@ This MicroPython conversion/modification is also licensed under the MIT License.
 - SparkFun BME280
 
 
+**Product Links:**
 
-**Product Link:** 
-- https://www.digikey.com/en/products/detail/raspberry-pi/SC0918/16608263
-- https://www.digikey.com/en/products/detail/raspberry-pi/SC1633/25862726
-- https://www.sparkfun.com/sparkfun-atmospheric-sensor-breakout-bme280-qwiic.html?gad_source=1&gad_campaignid=21251727806&gbraid=0AAAAADsj4EQWOjbxduVciTlwHQFJbTeEu&gclid=CjwKCAjw857RBhAgEiwAI-1yKJC5esQGuOEy0-Cbsdb0PM-7PAET6qnOVUe3zWOvJQkhEtM4RHMzWBoCsa8QAvD_BwE
+- [Raspberry Pi Pico W - DigiKey](https://www.digikey.com/en/products/detail/raspberry-pi/SC0918/16608263)
+- [Raspberry Pi Pico 2 W - DigiKey](https://www.digikey.com/en/products/detail/raspberry-pi/SC1633/25862726)
+- [SparkFun Atmospheric Sensor Breakout - BME280 Qwiic](https://www.sparkfun.com/sparkfun-atmospheric-sensor-breakout-bme280-qwiic.html)
 
 
 > [!NOTE]
