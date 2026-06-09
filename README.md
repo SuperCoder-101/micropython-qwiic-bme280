@@ -68,7 +68,7 @@ qwiic_i2c/
 
 ## Example Usage
 
-```
+```python
 import time
 import micropython_qwiic_bme280 as bme280
 
