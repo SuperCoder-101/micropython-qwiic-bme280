@@ -13,7 +13,7 @@ These examples assume that the required files from the main `lib/` folder have a
 
 ## Example Files
 
-### `basic_readings.py`
+### `Basic_Readings.py`
 
 This is the best example to try first.
 
@@ -25,13 +25,13 @@ It reads and prints the basic BME280 sensor values:
 
 Use this example to confirm that the sensor is connected correctly and that the library is working.
 
-### `fahrenheit.py`
+### `Temp_In_Fahrenheit.py`
 
 This example reads the temperature from the BME280 and converts it from Celsius to Fahrenheit.
 
 Use this example if you want temperature readings in Fahrenheit.
 
-### `weather_display.py`
+### `Weather_Display.py`
 
 This example prints the BME280 readings in a cleaner weather-station style format.
 
