@@ -34,6 +34,7 @@ Required files:
 ```text
 lib/qwiic_i2c/
 lib/qwiic_bme280.py
+```
 
 After copying, your board should have something like the above.
 
