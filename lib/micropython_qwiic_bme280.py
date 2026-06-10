@@ -7,10 +7,10 @@
 # https://github.com/sparkfun/qwiic_bme280_py
 #
 # Original library written by SparkFun Electronics, May 2019.
-# MicroPython conversion by Sophia Julianna Anderson (@SuperCoder-101), 2026.
+# MicroPython conversion by Sophia J Anderson (@SuperCoder-101), 2026.
 #
 # Copyright (c) 2019 SparkFun Electronics
-# Copyright (c) 2026 Sophia Julianna Anderson
+# Copyright (c) 2026 Sophia J Anderson
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
 # of this software and associated documentation files (the "Software"), to deal
